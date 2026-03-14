@@ -1,0 +1,126 @@
+body {
+    background-color: #e9ecef;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    color: #343a40;
+    margin-bottom: 20px;
+}
+
+section {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    max-width: 1000px;
+    margin: auto;
+}
+
+#formulario {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="button"] {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="button"]:hover {
+    background-color: #218838;
+}
+
+/* Container de Cards */
+#mapa-calor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* Estilo do Card */
+.alerta {
+    background-color: #ffffff;
+    border-left: 10px solid #ffc107;
+    padding: 15px;
+    border-radius: 8px;
+    width: 250px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.perigo { border-left-color: #dc3545; background-color: #fff5f5; animation: pulsar 1.5s infinite; }
+.urgente { border-left-color: #fd7e14; }
+
+@keyframes pulsar {
+    0% { box-shadow: 0 0 0 0px rgba(220, 53, 69, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(220, 53, 69, 0); }
+    100% { box-shadow: 0 0 0 0px rgba(220, 53, 69, 0); }
+}
+
+.btn-fechar {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: transparent;
+    color: #999;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 5px 8px;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+
+.btn-fechar:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Garante que o card aceite elementos posicionados dentro dele */
+.alerta {
+    position: relative; /* Importante para o botão de fechar não "fugir" do card */
+    /* ... mantenha o restante do seu estilo do card ... */
+}
+
+.banner-text p {
+    margin: 2px 0;
+    color: #4a5568;
+    line-height: 1.4;
+}
+
+.banner-text p strong {
+    color: #2d3748;
+    font-size: 1em;
+}
+
+.banner-text p small {
+    color: #718096;
+    font-size: 0.85em;
+    display: block; /* Faz a segunda frase pular para a linha de baixo */
+    margin-top: 4px;
+}
+
+.linha-divisoria {
+    border: 0;
+    border-top: 1px solid #dee2e6; /* Cor cinza clara, mais moderna */
+    margin: 20px 0; /* Cria um espaço de 20px em cima e embaixo da linha */
+    width: 100%;
+}

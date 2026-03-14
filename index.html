@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Monitor de Ocorrências - Roraima Energia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>⚡ Monitor de Ocorrências Real-Time</h1>
+    </header>
+
+    <section>
+<div class="banner-informativo">
+    <div class="banner-text">
+        <p style="text-align: center;">
+            <small>Painel de controle para registro e visualização de ocorrências em tempo real.
+            <br>Use este espaço para reportar incidentes críticos e consultar o que já foi registrado por outros colegas de turno.</small>
+        </p>
+    </div>
+
+        <hr class="linha-divisoria">
+
+</div>
+
+<div id="formulario">
+    </div>
+
+        <div id="formulario">
+            <div class="campo">
+                <strong><label>Bairro ou localidade:</label></strong>
+                <input type="text" id="txtbairro" placeholder="Ex: Asa branca, Bonfim...">
+            </div>
+
+            <div class="campo">
+                <strong><label>Tipo de Ocorrência:</label></strong>
+                <select id="seltipo">
+                    <option value="" disabled selected>Selecione uma ocorrência</option>
+                    <option value="Falta de Energia">Falta de Energia</option>
+                    <option value="Transformador">Transformador</option>
+                    <option value="Fio Partido">Risco de vida</option>
+                    <option value="Outro">Outro (especificar)</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <strong><label>Observação:</label></strong>
+                <input type="text" id="txtobs" placeholder="Ex: Próximo ao posto...">
+            </div>
+
+            <div class="botoes">
+                <input type="button" value="Registrar" onclick="registrar()">
+                <input type="button" value="Limpar tudo" onclick="limpar()" class="btn-limpar" style="background-color: #dc3545; margin-left: 10px;">
+            </div>
+        </div>
+
+        <div id="mapa-calor">
+            </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
